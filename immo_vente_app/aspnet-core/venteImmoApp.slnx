@@ -1,0 +1,35 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/venteImmoApp.Application.Contracts/venteImmoApp.Application.Contracts.csproj" />
+    <Project Path="src/venteImmoApp.Application/venteImmoApp.Application.csproj" />
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <Project Path="src/venteImmoApp.DbMigrator/venteImmoApp.DbMigrator.csproj" />
+    <Project Path="src/venteImmoApp.Domain.Shared/venteImmoApp.Domain.Shared.csproj" />
+    <Project Path="src/venteImmoApp.Domain/venteImmoApp.Domain.csproj" />
+    <Project Path="src/venteImmoApp.EntityFrameworkCore/venteImmoApp.EntityFrameworkCore.csproj" />
+    <Project Path="src/venteImmoApp.HttpApi.Client/venteImmoApp.HttpApi.Client.csproj" />
+    
+    <Project Path="src/venteImmoApp.HttpApi.Host/venteImmoApp.HttpApi.Host.csproj" />
+    <Project Path="src/venteImmoApp.HttpApi/venteImmoApp.HttpApi.csproj" />
+    
+    
+    
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/venteImmoApp.Application.Tests/venteImmoApp.Application.Tests.csproj" />
+    <Project Path="test/venteImmoApp.Domain.Tests/venteImmoApp.Domain.Tests.csproj" />
+    <Project Path="test/venteImmoApp.EntityFrameworkCore.Tests/venteImmoApp.EntityFrameworkCore.Tests.csproj" />
+    <Project Path="test/venteImmoApp.HttpApi.Client.ConsoleTestApp/venteImmoApp.HttpApi.Client.ConsoleTestApp.csproj" />
+    
+    <Project Path="test/venteImmoApp.TestBase/venteImmoApp.TestBase.csproj" />
+    
+  </Folder>
+</Solution>

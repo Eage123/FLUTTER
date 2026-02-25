@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "784468920724",
+    "project_id": "tp-mobile-6f44e",
+    "storage_bucket": "tp-mobile-6f44e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:784468920724:android:032f9104dd51d319972781",
+        "android_client_info": {
+          "package_name": "com.example.immo_vente"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "784468920724-ageac2mbg065dkjlfeijv1po4k7l11b4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNqsdVu2z8rfkYlRvif46NrUAQuG41-qM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "784468920724-ageac2mbg065dkjlfeijv1po4k7l11b4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:784468920724:android:1d435837720343ae972781",
+        "android_client_info": {
+          "package_name": "com.example.tp_mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "784468920724-2k0t4kkqsjb208mnaq99d2hri34gfbo5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.tp_mobile",
+            "certificate_hash": "95b214c67b93bb1b54b18fc6585ec24444174d77"
+          }
+        },
+        {
+          "client_id": "784468920724-ageac2mbg065dkjlfeijv1po4k7l11b4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNqsdVu2z8rfkYlRvif46NrUAQuG41-qM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "784468920724-ageac2mbg065dkjlfeijv1po4k7l11b4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
